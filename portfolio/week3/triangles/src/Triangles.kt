@@ -1,4 +1,4 @@
- // Functions for working with triangle geometry
+// Functions for working with triangle geometry
 
 import kotlin.math.sqrt
 
@@ -10,9 +10,7 @@ fun isValidTriangle(t: Triangle): Boolean {
 }
 
 fun triangleArea(t: Triangle): Double {
-    require(isValidTriangle(t)) {
-        "Invalid triangle"
-    }
+    require(isValidTriangle(t)) { "Invalid triangle" }
 
     val (a, b, c) = t
     val s = (a + b + c) / 2
