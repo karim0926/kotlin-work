@@ -16,19 +16,19 @@ class MedianTest : FreeSpec({
         }
     }
 
-    "Median of 1 element is that element" {
-        median(listOf(7f)) shouldBe (7f plusOrMinus tolerance)
+    "Median when size=1" {
+        median(listOf(7.0f)) shouldBe (7.0f plusOrMinus tolerance)
     }
 
-    "Median of 2 elements (unordered) is their average" {
-        median(listOf(8f, 2f)) shouldBe (5f plusOrMinus tolerance)
+    "Median when size=2" {
+        median(listOf(8.0f, 2.0f)) shouldBe (5.0f plusOrMinus tolerance)
     }
 
-    "Median of 3 shuffled elements is the middle after sorting" {
-        median(listOf(10f, 2f, 4f)) shouldBe (4f plusOrMinus tolerance)
+    "Median when size=3" {
+        median(listOf(10.0f, 2.0f, 4.0f)) shouldBe (4.0f plusOrMinus tolerance)
     }
 
-    "Median of 4 shuffled elements is the average of the middle two" {
-        median(listOf(9f, 1f, 7f, 3f)) shouldBe (5f plusOrMinus tolerance)
+    "Median when size=4" {
+        median(listOf(9.0f, 1.0f, 7.0f, 3.0f)) shouldBe (5.0f plusOrMinus tolerance)
     }
 })
